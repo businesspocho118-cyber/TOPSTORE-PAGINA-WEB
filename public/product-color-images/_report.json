@@ -5,8 +5,8 @@
     "accesorios",
     "MUJERES/Enterizo NUEVO TESTTTT"
   ],
-  "copiedImageCount": 183,
-  "mappedVariantCount": 94,
+  "copiedImageCount": 181,
+  "mappedVariantCount": 93,
   "mappedProductCount": 29,
   "mappedFolders": [
     {
@@ -565,12 +565,6 @@
       "productId": "top-deportivo",
       "folder": "Camel",
       "color": "Camel",
-      "images": 2
-    },
-    {
-      "productId": "short-push-up-corte-en-v",
-      "folder": "ROJO",
-      "color": "Rojo",
       "images": 2
     }
   ],

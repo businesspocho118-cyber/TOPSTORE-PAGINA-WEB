@@ -908,16 +908,6 @@ export const productColorImageManifest = {
         "/product-color-images/short-push-up-corte-en-v/vinotinto/01-short-push-up-rojo-frontal.jpeg",
         "/product-color-images/short-push-up-corte-en-v/vinotinto/02-short-push-up-rojo-espalda.jpeg"
       ]
-    },
-    "rojo": {
-      "productId": "short-push-up-corte-en-v",
-      "productFolder": "ROJO",
-      "colorLabel": "Rojo",
-      "colorKey": "rojo",
-      "images": [
-        "/product-color-images/short-push-up-corte-en-v/rojo/01-short-push-up-rojo-frontal.png",
-        "/product-color-images/short-push-up-corte-en-v/rojo/02-short-push-up-rojo-espalda.png"
-      ]
     }
   },
   "tops-nuevos": {
@@ -1054,8 +1044,8 @@ export const productColorImageReport = {
     "accesorios",
     "MUJERES/Enterizo NUEVO TESTTTT"
   ],
-  "copiedImageCount": 183,
-  "mappedVariantCount": 94,
+  "copiedImageCount": 181,
+  "mappedVariantCount": 93,
   "mappedProductCount": 29,
   "mappedFolders": [
     {
@@ -1614,12 +1604,6 @@ export const productColorImageReport = {
       "productId": "top-deportivo",
       "folder": "Camel",
       "color": "Camel",
-      "images": 2
-    },
-    {
-      "productId": "short-push-up-corte-en-v",
-      "folder": "ROJO",
-      "color": "Rojo",
       "images": 2
     }
   ],
